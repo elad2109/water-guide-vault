@@ -822,6 +822,29 @@
   }
 </style>
 
+
+<style id="mobileZoomStyles">
+  html {
+    font-size: 19px !important;
+    -webkit-text-size-adjust: 100%;
+  }
+  @media (max-width: 768px) {
+    html {
+      font-size: 20px !important;
+    }
+  }
+  p, li, td, th, span, div {
+    line-height: 1.62;
+  }
+  .cap-desc, .table-card td, .step-desc, .hero-sub {
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+  }
+  #fontSizeControlBar button:hover {
+    filter: brightness(1.2);
+  }
+</style>
+
 </head>
 <body data-single-focus="true">
 
@@ -1150,7 +1173,6 @@
           <button type="button" id="openCommFormSec5Btn" class="btn-action primary" aria-haspopup="dialog" onclick="openCommunityFormModal()" data-en="📝 1. Add Question / Vendor Tip (In-Page Form)" data-he="📝 1. הוספת שאלה / ניסיון מהשטח (טופס מובנה בדף)">📝 1. Add Question / Vendor Tip (In-Page Form)</button>
           <button type="button" id="copyPromptBtn" class="btn-action" onclick="copyGroundedPrompt()" data-en="📋 2. Copy Stress-Test Prompt for Gemini" data-he="📋 2. העתק פרומפט מוכן לאתגור ב-Gemini">📋 2. Copy Stress-Test Prompt for Gemini</button>
           <a id="pdfDownloadBtnSec4" href="water_scale_guide_en.pdf" download="Israel_Home_Water_Scale_Guide_EN.pdf" class="btn-action" data-en="📄 3. Download Full Guide as PDF (For Home)" data-he="📄 3. הורדת המדריך המלא כ-PDF (ללימוד בבית)">📄 3. Download Full Guide as PDF (For Home)</a>
-          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=elad2109@gmail.com&amp;su=%5BWater%20Guide%20Challenge%5D%20New%20Vendor%20or%20Question%20to%20Verify&amp;body=Hi%20Elad%2C%0A%0APlease%20have%20your%20agent%20fact-check%20and%20add%20this%20question%2Fvendor%20claim%20to%20go%2Fil-water-guide%3A%0A%0A1.%20Product%20%2F%20Claim%3A%20%0A2.%20What%20I%20heard%20%2F%20found%3A%20" target="_blank" rel="noopener" class="btn-action" data-en="✉️ Direct Email Option ↗" data-he="✉️ חלופה: שליחה במייל ישיר ↗">✉️ Direct Email Option ↗</a>
         </div>
         <label for="sharedPromptTextarea" style="font-size:0.78rem;font-weight:600;color:var(--muted);display:block;" data-en="Ready-to-paste prompt (loads all verified physics, IS 1505 / NSF standards, and TLV community findings into any colleague's AI agent):" data-he="פרומפט מוכן להדבקה (טוען ל-Gemini של כל חבר בגוגל את כל חוקי הפיזיקה, תקן 1505/NSF והממצאים שלנו כדי שתוכלו לשאול שאלות המשך ולאתגר מותגים):">Ready-to-paste prompt (loads all verified physics, IS 1505 / NSF standards, and TLV community findings into any colleague's AI agent):</label>
         <textarea id="sharedPromptTextarea" class="prompt-copy-area" readonly>Act as a skeptical, evidence-based water engineering advisor grounded in the Google Israel Community Water &amp; Scale Guide (go/il-water-guide). Apply these verified constraints: (1) Israeli sewage brine regulations ban salt ion-exchange softeners on apartment main pipes; (2) Neither Siliphos (polyphosphate) nor galvanic/TAC (IPS KalyxX) removes dissolved Ca/Mg ions, so 100% of minerals remain on shower glass when water droplets evaporate (only hydrophobic silica nano-coating like EnduroShield/Nano Glass GL-1 + a 5s squeegee solves shower glass); (3) Ca/Mg are essential minerals for human health, whereas main-line Siliphos adds phosphates to drinking water; (4) On under-sink InSinkErator bars, distinguish carbon-only US filters (F-1000/2000, 0% scale protection) from the UK hard-water model F-701R (WRAS certified, sold via IDGU, includes scale-inhibiting resin rated 454L / 6 months); (5) Verify every vendor claim against full-system Israeli Standard IS 1505, WRAS, or NSF/ANSI 42/53/61/372 (flagging partial component tests or unit-test-without-E2E marketing). Now stress-test my question:</textarea>
@@ -1319,7 +1341,6 @@
       <span><span data-en="Compiled by " data-he="רוכז ואומת על ידי ">Compiled by </span><strong><a href="#" target="_blank" rel="noopener" style="color: var(--primary); text-decoration: underline;">Elad Ben-David</a></strong><span data-en=" • Synthesized from Israeli Standard 1505, NSF/WRAS specs &amp; independent engineering lab benchmarks." data-he=" • מבוסס על תו תקן 1505, תקני NSF/WRAS ולקחי קהילת עובדי גוגל ישראל (באנונימיות מלאה)."> • Synthesized from Israeli Standard 1505, NSF/WRAS specs &amp; independent engineering lab benchmarks.</span></span>
       <span style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
         <button type="button" class="btn-action" aria-haspopup="dialog" onclick="openCommunityFormModal()" data-en="📝 Add Question / Vendor Tip" data-he="📝 הוספת שאלה / ניסיון מהשטח">📝 Add Question / Vendor Tip</button>
-        <span><span data-en="Spotted an outdated detail, broken link, or missing tip? Email " data-he="מצאתם פרט לא מעודכן, לינק שבור או בדיקת מעבדה חסרה? שלחו מייל ל-">Spotted an outdated detail, broken link, or missing tip? Email </span><a href="mailto:elad2109@gmail.com?subject=Update%20%2F%20Tip%20for%20go%2Fil-water-guide" style="color: var(--primary); text-decoration: underline; font-weight: 600;">elad2109@gmail.com</a></span>
       </span>
     
 <div style="margin-top:40px;padding:16px 20px;background:rgba(239,68,68,0.06);border:1px solid rgba(239,68,68,0.2);border-radius:10px;font-size:0.78rem;color:var(--muted);line-height:1.5;direction:rtl;text-align:right;">
